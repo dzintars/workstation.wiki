@@ -6,7 +6,7 @@ To run ZSH you need some terminal emulator like Gnome-terminal or URxvt. IIRC UR
 
 To customize i3wm theme there is a good toll called `lxappearance`.
 
-# Breeze icon pack
+Breeze icon pack
 ```sh
 sudo dnf install breeze-icon-theme
 ```
