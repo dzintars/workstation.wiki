@@ -20,3 +20,19 @@ sudo dnf install breeze-icon-theme
 
 ## Theme
 https://github.com/adapta-project/adapta-gtk-theme
+
+- Fedora
+- Nvidia
+- i3wm
+- i3lock
+- Polybar
+- Powerline
+- Pcmanfm
+- Zsh
+- Tmux
+- Feh
+- Theme
+- Coursor
+- Icons
+
+[Menlo font for Powerline](https://github.com/abertsch/Menlo-for-Powerline)
