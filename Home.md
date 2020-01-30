@@ -31,6 +31,7 @@ https://github.com/adapta-project/adapta-gtk-theme
 ## Ranger
 To open selected file use `:open_with vim`.
 To enable text file syntax highlighting use `sudo dnf install highlight` and reopen Ranger.
+To show hidden files use `z h`
 
 ## Powerline
 
