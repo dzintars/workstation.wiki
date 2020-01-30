@@ -9,7 +9,9 @@ To configure Compton `opacity-rule` you need to know application class or class 
 
 To restart compton you need to kill any running compton process.Search an process id with `top` or kind tool and execute `kill 2216`. This will kill running compton. Then all you need to do is to run `compton` in terminal. When you change some property stop compton in terminal by `ctrl + c` and run it again.
 
-To run compton as background process use `compton &`.
+To run Compton as background process use `compton &`.
+
+To run Compton automatically every time you start i3wm add `exec --no-startup-id "compton -b"` to the end of `~/.config/i3/config`.
 
 ## Zsh
 
