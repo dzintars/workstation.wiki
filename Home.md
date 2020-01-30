@@ -1,0 +1,12 @@
+Welcome to the workstation wiki!
+
+To configure Compton `opacity-rule` you need to know application class or class name. Easiest way to find it is to use `xprop` CL tool. Run it and point cursor to application. You will see bunch of output including line neat to the end of output `WM_CLASS(STRING) = "gnome-terminal-server", "Gnome-terminal"`. So you can use those to define custom opacity rules in Compton.
+
+To run ZSH you need some terminal emulator like Gnome-terminal or URxvt. IIRC URxvt comes with i3wm by default. But Gnome desktop environment includes it's own gnome-terminal. Some people recommend to use ZSH in URxvt. I found somewhat URxvt too complicated to use. As example familiar command like ctrl + shift + c | v does not work out of the box, etc and requires configuration out of the box. So i stick with gnome-terminal for now. I general i want to get rid of Gnome, but later.
+
+To customize i3wm theme there is a good toll called `lxappearance`.
+
+# Breeze icon pack
+```sh
+sudo dnf install breeze-icon-theme
+```
