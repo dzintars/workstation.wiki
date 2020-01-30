@@ -8,3 +8,5 @@ Image previews work in URxvt.
 [how-to-install-ranger](https://vitux.com/how-to-install-ranger-terminal-file-manager-on-linux/)
 
 [optional-dependencies](https://github.com/ranger/ranger#optional-dependencies)
+
+[Navigation](https://www.digitalocean.com/community/tutorials/installing-and-using-ranger-a-terminal-file-manager-on-a-ubuntu-vps#Navigation)
