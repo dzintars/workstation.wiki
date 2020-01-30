@@ -1,5 +1,10 @@
 Welcome to the workstation wiki!
 
+## Compton
+
+Compton is required for i3wm if you want to have fancy transparency and shadows for windows.
+Its configuration is located in `~/.config/compton.conf`
+
 To configure Compton `opacity-rule` you need to know application class or class name. Easiest way to find it is to use `xprop` CL tool. Run it and point cursor to application. You will see bunch of output including line neat to the end of output `WM_CLASS(STRING) = "gnome-terminal-server", "Gnome-terminal"`. So you can use those to define custom opacity rules in Compton.
 
 To restart compton you need to kill any running compton process.Search an process id with `top` or kind tool and execute `kill 2216`. This will kill running compton. Then all you need to do is to run `compton` in terminal. When you change some property stop compton in terminal by `ctrl + c` and run it again.
