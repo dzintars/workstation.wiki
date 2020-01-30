@@ -10,3 +10,6 @@ Breeze icon pack
 ```sh
 sudo dnf install breeze-icon-theme
 ```
+
+## Theme
+https://github.com/adapta-project/adapta-gtk-theme
