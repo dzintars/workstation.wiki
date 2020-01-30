@@ -26,7 +26,8 @@ sudo dnf install breeze-icon-theme
 https://github.com/adapta-project/adapta-gtk-theme
 
 ## Ranger
-To open selected file use `:open_with vim`
+To open selected file use `:open_with vim`.
+To enable text file syntax highlighting use `sudo dnf install highlight` and reopen Ranger.
 
 ## Powerline
 
