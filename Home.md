@@ -11,6 +11,8 @@ To restart compton you need to kill any running compton process.Search an proces
 
 To run compton as background process use `compton &`.
 
+## Zsh
+
 To run ZSH you need some terminal emulator like Gnome-terminal or URxvt. IIRC URxvt comes with i3wm by default. But Gnome desktop environment includes it's own gnome-terminal. Some people recommend to use ZSH in URxvt. I found somewhat URxvt too complicated to use. As example familiar command like ctrl + shift + c | v does not work out of the box, etc and requires configuration out of the box. So i stick with gnome-terminal for now. I general i want to get rid of Gnome, but later.
 
 To customize i3wm theme there is a good toll called `lxappearance`.
@@ -25,6 +27,10 @@ https://github.com/adapta-project/adapta-gtk-theme
 
 ## Ranger
 To open selected file use `:open_with vim`
+
+## Powerline
+
+If you installed Powerline probably you will notice that some icons are squeezed. This is because of font character width. To solve that you need to configure your terminal emulator to use mono space fonts where all font characters has the same width. The same applies to Polybar. In Gnome-terminal go to Edit -> Preferences. Select your profile and under Text tab tweak your fonts. I am using Monospace Regulear 10.
 
 - Fedora
 - Nvidia
