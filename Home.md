@@ -23,6 +23,9 @@ sudo dnf install breeze-icon-theme
 ## Theme
 https://github.com/adapta-project/adapta-gtk-theme
 
+## Ranger
+To open selected file use `:open_with vim`
+
 - Fedora
 - Nvidia
 - i3wm
@@ -30,6 +33,7 @@ https://github.com/adapta-project/adapta-gtk-theme
 - Polybar
 - Powerline
 - Pcmanfm
+- Ranger
 - Zsh
 - Tmux
 - Feh
