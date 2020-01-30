@@ -36,6 +36,9 @@ To enable text file syntax highlighting use `sudo dnf install highlight` and reo
 To show hidden files use `z h`
 https://www.digitalocean.com/community/tutorials/installing-and-using-ranger-a-terminal-file-manager-on-a-ubuntu-vps
 
+To open Ranger via i3wm shortcut add `bindsym $mod+Shift+Return exec gnome-terminal -e ranger
+` in `~/.config/i3/config`.
+
 ## Powerline
 
 If you installed Powerline probably you will notice that some icons are squeezed. This is because of font character width. To solve that you need to configure your terminal emulator to use mono space fonts where all font characters has the same width. The same applies to Polybar. In Gnome-terminal go to Edit -> Preferences. Select your profile and under Text tab tweak your fonts. I am using Monospace Regulear 10.
