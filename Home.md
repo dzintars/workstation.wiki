@@ -15,6 +15,9 @@ To run compton as background process use `compton &`.
 
 To run ZSH you need some terminal emulator like Gnome-terminal or URxvt. IIRC URxvt comes with i3wm by default. But Gnome desktop environment includes it's own gnome-terminal. Some people recommend to use ZSH in URxvt. I found somewhat URxvt too complicated to use. As example familiar command like ctrl + shift + c | v does not work out of the box, etc and requires configuration out of the box. So i stick with gnome-terminal for now. I general i want to get rid of Gnome, but later.
 
+Clear text from right to left - `ctrl u`
+Clear text from left to right - `ctrl k`
+
 To customize i3wm theme there is a good toll called `lxappearance`.
 
 Breeze icon pack
