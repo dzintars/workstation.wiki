@@ -48,6 +48,7 @@ If you installed Powerline probably you will notice that some icons are squeezed
 - i3wm
 - i3lock
 - Polybar
+- Alacritty
 - Powerline
 - Pcmanfm
 - Ranger
@@ -55,7 +56,8 @@ If you installed Powerline probably you will notice that some icons are squeezed
 - Tmux
 - Feh
 - Theme
-- Coursor
+- Cursor
 - Icons
+- NeoVim
 
 [Menlo font for Powerline](https://github.com/abertsch/Menlo-for-Powerline)
