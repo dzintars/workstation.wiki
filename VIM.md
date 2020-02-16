@@ -2,4 +2,4 @@
 
 ## Todo
 
-[] Shortcut to open `~/.config/nvim/init.vim`
+ [ ] Shortcut to open `~/.config/nvim/init.vim`
